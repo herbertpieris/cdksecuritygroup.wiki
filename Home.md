@@ -25,5 +25,3 @@ UPDATE_SG_[security group id].csv
 
 ### Delete
 DELETE_SG_[security group id].csv
-
-# Deployment
