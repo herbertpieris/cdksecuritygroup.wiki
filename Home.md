@@ -7,10 +7,23 @@ The purpose of this project is to simplify the workload of network team in curre
 ## Flow
 
 1. User upload csv file to s3 bucket
-2. 
-3. S3 put event trigger lambda
-4. lambda will process accordingly
-5. Security group will be created, updated or deleted
+2. S3 put event trigger lambda
+3. lambda will process accordingly
+4. Security group will be created, updated or deleted
 
 ## Limitation
 1. At the moment max row for ingress and egress is 60 for 1 Security group, code in lambda is not compatible for more than 60 row ingress or egress
+
+## CSV name convention
+There's view rule on naming the csv file
+
+### Create
+NEW_SG_[vpc id]_[security group name].csv
+
+### Update
+UPDATE_SG_[security group id].csv
+
+### Delete
+DELETE_SG_[security group id].csv
+
+# Deployment
