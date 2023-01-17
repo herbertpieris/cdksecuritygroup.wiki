@@ -8,5 +8,6 @@ For AWS CDK installation please visit following url https://docs.aws.amazon.com/
 # Deployment
 1. You can fork this repo if you want
 2. Also you can clone it to local computer
+
 `git clone https://github.com/herbertpieris/cdksecuritygroup.git`
 2. 
