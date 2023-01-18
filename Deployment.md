@@ -10,6 +10,7 @@
 2. Create new folder
 
 `mkdir cdksecuritygroup`
+
 `cd cdksecuritygroup`
 
 ## Git
