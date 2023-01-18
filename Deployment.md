@@ -1,12 +1,24 @@
 # Prerequisite
-1. CDK
+1. Git
 2. python ( minimum 3.7 )
-
-# Installing CDK
-For AWS CDK installation please visit following url https://docs.aws.amazon.com/cdk/v2/guide/getting_started.html
+3. CDK
+4. AWS cli
 
 # Deployment
-1. You can fork this repo if you want
-2. Also you can clone it to local computer
+## Create folder
+1. Choose folder path
+2. Create new folder
+
+`mkdir cdksecuritygroup`
+`cd cdksecuritygroup`
+
+## Git
+1. Install git
+1. You can fork the repo to add it as your own repo 
+2. Then clone it to local computer
+
 `git clone https://github.com/herbertpieris/cdksecuritygroup.git`
-2. 
+
+## Run
+1. source .venv/bin/activate
+2. cdk deploy
